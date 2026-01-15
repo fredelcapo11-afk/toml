@@ -1,0 +1,5 @@
+app = "investfred-bot"
+primary_region = "mia"
+[build]
+[processes]
+app = "python bot.py"
